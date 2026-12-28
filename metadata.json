@@ -1,0 +1,6 @@
+{
+  "name": "Kukar Pantau ODOL",
+  "description": "Aplikasi pencatatan lapangan dan dashboard analitik pelanggaran angkutan barang (ODOL) Dinas Perhubungan Kabupaten Kutai Kartanegara yang terhubung langsung ke Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
